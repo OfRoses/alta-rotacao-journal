@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## REDLINE architecture
+
+- Editorial articles, technical specifications, and Unsplash photography are centralized in `src/data/editorial.ts` so every reader, filter, and gallery renders the same source of truth.
+- The magazine is a single Portuguese editorial route at `/`; overlays handle reading and photography without adding backend or runtime dependencies.
